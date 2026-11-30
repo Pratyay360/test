@@ -1,0 +1,27 @@
+<footer>
+  {% if config.extra.contact_url %}
+  <div class="footer-actions">
+    <a class="contact-cta" href="{{ config.extra.contact_url | safe }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope icon-before" aria-hidden="true"></i>Contact</a>
+  </div>
+  {% endif %}
+  <span class="copyright">
+    © {{ now() | date(format="%Y") }} {{ config.extra.author | default(value="Your Name") }}. Powered by <a href="https://www.getzola.org"><u>Zola</u></a>.
+  </span>
+  {% if config.extra.repository or config.extra.blog_url %}
+  <nav class="navigation-footer" aria-label="Footer">
+    <ul>
+      {% if config.extra.repository %}
+      <li><a href="{{ config.extra.repository | safe }}" rel="noopener noreferrer"><i class="fa-brands fa-github icon-before" aria-hidden="true"></i>Repository</a></li>
+      {% endif %}
+      {% if config.extra.blog_url %}
+      <li><a href="{{ config.extra.blog_url | safe }}" rel="noopener noreferrer"><i class="fa-solid fa-pen-nib icon-before" aria-hidden="true"></i>Blog</a></li>
+      {% endif %}
+    </ul>
+  </nav>
+  {% endif %}
+  {% if config.extra.goatcounter %}
+  <noscript>
+    <img src="{{ config.extra.goatcounter }}?p={{ current_path | default(value='/404') | urlencode }}" alt="" width="1" height="1" />
+  </noscript>
+  {% endif %}
+</footer>

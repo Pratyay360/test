@@ -1,0 +1,53 @@
+base_url = "https://c6808e1f8452d4e57ce16dea08.surge.sh"
+title = "Lorem Docs"
+description = "Developer documentation, set up guides for projects by lorem"
+default_language = "en"
+author = "lorem"
+compile_sass = true
+generate_feeds = true
+feed_filenames = ["atom.xml", "rss.xml"]
+minify_html = true
+build_search_index = true
+output_dir = "dist"
+taxonomies = [{ name = "tags", feed = true }]
+
+[markdown]
+smart_punctuation = true
+
+[markdown.highlighting]
+theme = "dark-plus"
+
+[extra]
+author = "Lorem Ipsum"
+locales = ["en"]
+github = "https://github.com/lightcms/template_lcms"
+site_url = "https://c6808e1f8452d4e57ce16dea08.surge.sh"
+og_image = "og-image.png"
+goatcounter = "https://blogstemplate.goatcounter.com/count"
+contact_url = "https://app.youform.com/forms/8kgi7jvm"
+timeformat = "%B %e, %Y"
+
+[[extra.menu]]
+name = "Home"
+url = "/"
+icon = "fa-solid fa-house"
+
+[[extra.menu]]
+name = "Getting Started"
+url = "started-projects-tools"
+icon = "fa-solid fa-compass"
+
+[[extra.menu]]
+name = "Guides"
+url = "guides"
+icon = "fa-solid fa-book-open"
+
+[[extra.menu]]
+name = "Privacy"
+url = "privacy"
+icon = "fa-solid fa-shield-halved"
+
+[[extra.menu]]
+name = "Search"
+url = "search"
+icon = "fa-solid fa-magnifying-glass"
