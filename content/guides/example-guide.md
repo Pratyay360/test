@@ -5,6 +5,7 @@ draft: true
 tags:
   - guide
 date: '2026-12-18T20:02:44.662Z'
+slug: example-guide
 ---
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo.
 
