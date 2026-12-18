@@ -1,7 +1,7 @@
 ---
 title: 'Lorem Ipsum: A Step-by-Step Guide'
 description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.'
-draft: true
+draft: false
 tags:
   - guide
 date: '2026-12-18T20:02:44.662Z'
