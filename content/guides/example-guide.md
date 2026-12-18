@@ -45,7 +45,6 @@ Maecenas faucibus mollis interdum. Cras mattis consectetur purus sit amet fermen
 
 ## Related
 
-- [Project overview](../project-overview)
-- [Getting started](../started-projects-tools)
+
 
 ![null](https://raw.githack.com/Pratyay360/test/main/static/images/image.webp)
