@@ -1,11 +1,17 @@
 ---
-title: "Understanding LightCMS"
-description: "A practical guide to LightCMS — a lightweight, Git-native CMS"
+title: Understanding LightCMS
+description: 'A practical guide to LightCMS — a lightweight, Git-native CMS'
 weight: 10
 draft: false
-tags: ["lightcms", "cms", "guides"]
+tags:
+  - lightcms
+  - cms
+  - guides
+slug: lightcms-guide
+image: >-
+  https://raw.githack.com/Pratyay360/test/main/static/images/650982852-80154349-f501-4c97-86a1-6f3260296f75-png.webp
+date: '2026-12-22T07:52:37.071Z'
 ---
-
 # Understanding LightCMS
 
 LightCMS is a **lightweight, Git-native content management system** that keeps your content in Markdown and your workflow in Git. Unlike traditional database-driven CMSs, LightCMS stores everything as files in your repository — making versioning, collaboration, and deployment seamless.
